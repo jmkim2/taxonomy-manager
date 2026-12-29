@@ -37,7 +37,10 @@
 
 ## 설치 (Windows)
 
-1. 릴리스 ZIP을 **전체 압축 해제**한 뒤 `install.bat`을 실행합니다.
+[Releases 페이지](https://github.com/jmkim2/taxonomy-manager/releases)에서 최신 설치 팩을
+내려받습니다.
+
+1. ZIP을 **전체 압축 해제**한 뒤 `install.bat`을 실행합니다.
    `%LOCALAPPDATA%\Programs\TaxonomyManager`에 복사되고 바로 가기가 생깁니다.
    관리자 권한은 필요 없습니다. 서명되지 않은 프로그램이라 "Windows의 PC 보호"
    경고가 뜨면 [추가 정보] > [실행]을 누릅니다.
@@ -49,7 +52,7 @@
 ## 소스로 실행
 
 ```bash
-git clone https://github.com/YOUR-ACCOUNT/taxonomy-manager.git
+git clone https://github.com/jmkim2/taxonomy-manager.git
 cd taxonomy-manager
 npm install
 npm start            # Windows · macOS · Linux

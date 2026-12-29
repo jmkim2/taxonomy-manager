@@ -18,7 +18,7 @@
   "author": "EMBL Jeong Min Kim",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR-ACCOUNT/taxonomy-manager.git"
+    "url": "https://github.com/jmkim2/taxonomy-manager.git"
   },
   "scripts": {
     "start": "electron .",

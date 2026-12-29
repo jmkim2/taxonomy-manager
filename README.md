@@ -38,7 +38,10 @@ Chung-Ang University, and released here for other taxonomy groups to use.
 
 ## Install (Windows)
 
-1. Download the release ZIP, extract **the whole archive**, and run `install.bat`.
+Download the latest pack from the
+[Releases page](https://github.com/jmkim2/taxonomy-manager/releases).
+
+1. Extract **the whole archive** and run `install.bat`.
    The program is copied to `%LOCALAPPDATA%\Programs\TaxonomyManager` and a
    shortcut is created; administrator rights are not needed. The program is not
    code-signed, so SmartScreen asks for *More info → Run anyway*.
@@ -50,7 +53,7 @@ Chung-Ang University, and released here for other taxonomy groups to use.
 ## Run from source
 
 ```bash
-git clone https://github.com/YOUR-ACCOUNT/taxonomy-manager.git
+git clone https://github.com/jmkim2/taxonomy-manager.git
 cd taxonomy-manager
 npm install
 npm start            # Windows, macOS, Linux
