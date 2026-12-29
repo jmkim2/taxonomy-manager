@@ -1,0 +1,7 @@
+PretendardVariable.woff2
+
+Pretendard by Kil Hyung-jin (길형진), distributed under the SIL Open Font
+License 1.1. The font file is bundled here only so that the application
+renders identically offline.
+
+Upstream project and license text: https://github.com/orioncactus/pretendard

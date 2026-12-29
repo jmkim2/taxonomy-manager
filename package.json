@@ -1,0 +1,27 @@
+{
+  "name": "taxonomy-manager",
+  "productName": "TaxonomyManager",
+  "version": "1.0.0",
+  "description": "Taxonomy Manager - bacterial taxonomy experiment & manuscript manager (EMBL, Jeong Min Kim)",
+  "main": "main.js",
+  "license": "MIT",
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "mammoth": "^1.8.0",
+    "nodemailer": "^11.1.0"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.3.6",
+    "electron": "^33.4.11",
+    "electron-builder": "^26.18.0"
+  },
+  "author": "EMBL Jeong Min Kim",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR-ACCOUNT/taxonomy-manager.git"
+  },
+  "scripts": {
+    "start": "electron .",
+    "pack:win": "electron-packager . TaxonomyManager --platform=win32 --arch=x64 --out=dist --overwrite"
+  }
+}
